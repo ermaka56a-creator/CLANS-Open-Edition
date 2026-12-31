@@ -18,4 +18,3 @@ No original commercially licensed content packs, city assets, MetaHuman, origina
 
 The original code and documentation of this edition are available under the MIT license (see LICENSE). The original example map and four materials are provided to run and study the demo. This does not grant rights to the separate commercial CLANS project, Unreal Engine or third-party assets. This is an early prototype; external usage and adoption have not been established.
 
-
